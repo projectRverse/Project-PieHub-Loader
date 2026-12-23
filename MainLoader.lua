@@ -1476,16 +1476,16 @@ local gamesTab = MyWindow:CreateTab("Games")
 
 local gameList = {
 	{ Name = "8 Ball Duel",        URL = "https://raw.githubusercontent.com/carvxz/Cpioa/refs/heads/main/Cpioa.md", Raw = true },
-	{ Name = "Adopt Me" },
-	{ Name = "Blade Ball" },
+	{ Name = "Adopt Me",           URL = "https://raw.githubusercontent.com/projectRverse/MainADM/refs/heads/main/MainguiAdoptMe" },
+	{ Name = "Blade Ball",         URL = "https://raw.githubusercontent.com/projectRverse/BladeBallProject/refs/heads/main/BladeBallProject.lua" },
 	{ Name = "Crazy 8 Ball",       URL = "https://gist.githubusercontent.com/David566734/f57e7529de918c262a94ed814d51242e/raw/" },
 	{ Name = "Criminality",        URL = "https://api.jnkie.com/api/v1/luascripts/public/ee5bbd3f9f5bd55cbb35364acc0e69619c6c8e9b2e1d72897620ad206cae87f1/download" },
-	{ Name = "Fisch" },
-	{ Name = "Locked in Fishing" },
-	{ Name = "Murder Mystery 2" },
+	{ Name = "Fisch",              URL = "https://raw.githubusercontent.com/projectRverse/ProjectFischLoader/refs/heads/main/KeylessLoader" },
+	{ Name = "Locked in Fishing",  URL = "https://raw.githubusercontent.com/UniversalScriptHub/lockedfishing/refs/heads/main/piehub" },
+	{ Name = "Murder Mystery 2",   URL = "https://raw.githubusercontent.com/projectRverse/ProjectMM2/refs/heads/main/ProjectMM2Keyless.lua" },
 	{ Name = "Sniper Arena",       URL = "https://cloverhub.app/clover.lua" },
-	{ Name = "Steal a Brainrot" },
-	{ Name = "Toilet Tower Defence" },
+	{ Name = "Steal a Brainrot",   URL = "https://raw.githubusercontent.com/UniversalScriptHub/PieScriptV2/refs/heads/main/PieV2LoaderSAB" },
+	{ Name = "Toilet Tower Defence", URL = "https://raw.githubusercontent.com/projectRverse/ProjectTTD/refs/heads/main/TTDProject.Lua" },
 	{ Name = "Zone Stalker",       URL = "https://riftscripts.up.railway.app/api/v1/hub" },
 }
 
